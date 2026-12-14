@@ -1,0 +1,12 @@
+Item,Quantity,Current selection,Status / notes
+Enclosure and duct structure,1,700 x 300 x 300 mm target envelope,Concept only
+Flow straightener,1,Printed hexagonal-cell insert,Cell geometry and material TBD
+Controller,1,ESP32,Exact board variant TBD
+Force sensor,1,Load cell,Capacity and model TBD
+Load-cell interface,1,HX711,Module and wiring TBD
+Airflow probe,1,Pitot tube,Probe geometry and pressure range TBD
+Pressure sensor,1,Differential-pressure sensor,Model and interface TBD
+Display,1,3.5-inch ILI9488,Exact module and interface TBD
+Air mover,1,TBD,Select only after duct and safety requirements are reviewed
+Guards and fasteners,As required,TBD,Must be specified before operation
+Power supply,1,TBD,Voltage/current ratings must match selected components
